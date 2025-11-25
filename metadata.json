@@ -1,0 +1,5 @@
+{
+  "name": "Billiards Aiming Tutor",
+  "description": "An interactive billiards tutorial visualizing the ghost ball method, cut angles, and tangent line logic for center-ball shots.",
+  "requestFramePermissions": []
+}
